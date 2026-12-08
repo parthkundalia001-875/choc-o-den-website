@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choc-O-Den | Fresh cakes in Navrangpura, Ahmedabad</title>
+<meta name="description" content="Choc-O-Den is a neighbourhood bakery in Navrangpura, Ahmedabad. Fresh cakes and pastries, custom orders on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=DM+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="#home">Choc-O-Den</a>
+  <button class="burger" aria-expanded="false" aria-controls="nav" id="burger">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div>
+    <p class="status" id="status" aria-live="polite">Checking hours…</p>
+    <h1>Fresh cakes from Navrangpura</h1>
+    <p class="lead">A small neighbourhood bakery near H L Commerce College. Fresh cakes and pastries, and custom cakes for birthdays and celebrations.</p>
+    <p class="cta"><a class="btn" href="#menu">See the menu</a> <a class="btn alt" href="#contact">Order on WhatsApp</a></p>
+  </div>
+  <aside class="board" aria-label="Rated by customers">
+    <h2>Customer rating</h2>
+    <p class="big">4.0 / 5</p>
+    <p>Based on 46 Google reviews</p>
+    <p class="note">Ask on WhatsApp for today's flavours and prices.</p>
+  </aside>
+</section>
+
+<section id="about" class="split">
+  <h2>About us</h2>
+  <div>
+    <p>Choc-O-Den is a small bakery in Shivam Complex, Navrangpura, a short walk from H L Commerce College. People come for fresh cakes and pastries, and for custom cakes made for birthdays and family occasions.</p>
+    <p>Message us on WhatsApp with the flavour, size and date you need, and we will confirm the price and pickup time.</p>
+    <ul class="facts"><li>Fresh cakes</li><li>Custom orders</li><li>Pickup in Navrangpura</li><li>Order on WhatsApp</li></ul>
+  </div>
+</section>
+
+<section id="menu">
+  <h2>Menu</h2>
+  <p class="menunote">Flavours change daily. Ask on WhatsApp for today's list and prices.</p>
+  <div class="filters" role="group" aria-label="Filter menu">
+    <button class="on" data-f="all">All</button><button data-f="cakes">Cakes</button><button data-f="pastries">Pastries</button><button data-f="cookies">Cookies</button><button data-f="breads">Breads</button>
+  </div>
+  <ul class="grid" id="grid"></ul>
+</section>
+
+<section id="reviews" class="split">
+  <h2>Reviews</h2>
+  <div>
+    <p class="big">4.0 / 5</p>
+    <p>Customers rate Choc-O-Den 4.0 out of 5 across 46 Google reviews and describe the cakes as fresh and tasty.</p>
+    <p><a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Choc-O-Den+Navrangpura+Ahmedabad">Read reviews on Google Maps</a></p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Order or ask a question</h2>
+  <div class="contact">
+    <form id="form" novalidate>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+      <label>What would you like?<textarea name="msg" rows="4" required placeholder="e.g. 1 kg chocolate cake for Saturday, message on it: Happy Birthday"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit">Send on WhatsApp</button>
+    </form>
+    <div class="info">
+      <h3>Visit</h3>
+      <p>Shivam Complex, G-S, near H L Commerce College, Shri Sadma Society, Navrangpura, Ahmedabad 380009</p>
+      <h3>Hours</h3>
+      <p>Open daily, about 9:30 a.m. to 8:30 p.m. (call to confirm on holidays)</p>
+      <h3>Call</h3>
+      <p><a href="tel:+919227248122">+91 92272 48122</a></p>
+      <iframe title="Map of Navrangpura, Ahmedabad" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=72.54%2C23.02%2C72.59%2C23.06&amp;layer=mapnik"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+<footer><p>© 2026 Choc-O-Den. Website built as a student project; not the official site.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
